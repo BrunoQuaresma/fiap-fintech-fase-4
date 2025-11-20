@@ -1,0 +1,48 @@
+.avatar {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+}
+
+.badge-category-primary {
+  background-color: #cfe2ff !important;
+  color: #212529 !important;
+}
+.badge-category-danger {
+  background-color: #f8d7da !important;
+  color: #212529 !important;
+}
+.badge-category-warning {
+  background-color: #fff3cd !important;
+  color: #212529 !important;
+}
+.badge-category-success {
+  background-color: #d1e7dd !important;
+  color: #212529 !important;
+}
+.badge-category-secondary {
+  background-color: #e2e3e5 !important;
+  color: #212529 !important;
+}
+.badge-category-info {
+  background-color: #cff4fc !important;
+  color: #212529 !important;
+}
+
+.badge-category {
+  font-weight: 500;
+  font-size: 0.75rem;
+}
+
+.table th,
+.table td {
+  font-size: 0.875rem;
+}
+
+.table th {
+  font-weight: 500;
+}
+
+.col-sm {
+  width: 10rem;
+}
